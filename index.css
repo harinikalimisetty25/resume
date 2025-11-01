@@ -1,0 +1,93 @@
+html, body {
+    margin: 0;
+    background: #eee1e1;
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    height: 100vh;           /* full screen height */
+}
+
+.profile {
+    width: 500px;
+    height: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profile .dp {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid green;
+    object-fit :coverSS;
+    margin-bottom: 10px;
+}
+
+.profile .name {
+    font-size: 18px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+.profile .role {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.profile .role img {
+    width: 16px;
+    height: 16px;
+}
+
+.profile .about {
+    font-size: 14px;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.profile .about label {
+    font-size: 16px;
+    font-weight: bold;
+    color: green;
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.profile .about p {
+    text-align: justify;
+    font-size: 12px;
+}
+
+.profile .skills {
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+.profile .skills label {
+    font-size: 16px;
+    font-weight: bold;
+    color: green;
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.profile .skills span {
+    padding: 5px 10px;
+    background: #e2fce2;
+    margin: 3px;
+    border-radius: 5px;
+    color: green;
+    font-size: 12px;
+    display: inline-block;
+}
